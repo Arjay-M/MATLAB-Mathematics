@@ -1,0 +1,4 @@
+distkm=LightingDistance(5);
+
+
+
